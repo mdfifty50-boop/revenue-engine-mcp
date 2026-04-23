@@ -1,0 +1,19 @@
+{
+  "name": "Analytics Dashboard",
+  "description": "Data-driven dashboard with charts, KPIs, and data tables",
+  "framework": "Next.js 15",
+  "styling": "Tailwind CSS + shadcn/ui",
+  "pages": [
+    { "route": "/", "title": "Landing Page", "description": "Product overview and demo preview", "components": ["Hero", "DemoPreview", "FeatureList", "Footer"] },
+    { "route": "/dashboard", "title": "Overview", "description": "KPI cards and summary charts", "components": ["KPICards", "TrendChart", "ActivityFeed"] },
+    { "route": "/analytics", "title": "Analytics", "description": "Detailed analytics with filters", "components": ["DatePicker", "ChartGrid", "DataTable"] },
+    { "route": "/reports", "title": "Reports", "description": "Generated reports and exports", "components": ["ReportList", "ExportButton", "ScheduleForm"] },
+    { "route": "/settings", "title": "Settings", "description": "Dashboard configuration", "components": ["WidgetConfig", "AlertRules", "IntegrationList"] }
+  ],
+  "features": [
+    { "name": "Real-time KPIs", "priority": "must-have", "complexity": "medium" },
+    { "name": "Interactive Charts", "priority": "must-have", "complexity": "medium" },
+    { "name": "Data Export", "priority": "should-have", "complexity": "low" },
+    { "name": "Custom Alerts", "priority": "nice-to-have", "complexity": "high" }
+  ]
+}

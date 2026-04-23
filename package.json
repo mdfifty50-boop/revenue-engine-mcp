@@ -1,0 +1,68 @@
+{
+  "name": "revenue-engine-mcp",
+  "version": "1.0.0",
+  "description": "Autonomous revenue pipeline MCP — from market research to deployed, monetized product. Chains research, app generation, deployment, outreach, and payment collection into a single MCP tool chain.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "revenue-engine-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "better-sqlite3": "^11.7.0",
+    "zod": "^3.24.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.1.0",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/uuid": "^10.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "revenue",
+    "pipeline",
+    "app-generation",
+    "market-research",
+    "outreach",
+    "gcc",
+    "zatca",
+    "deployment",
+    "monetization",
+    "ai-agent",
+    "autonomous",
+    "saas",
+    "lead-generation"
+  ],
+  "homepage": "https://github.com/mdfifty50-boop/revenue-engine-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mdfifty50-boop/revenue-engine-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mdfifty50-boop/revenue-engine-mcp/issues"
+  },
+  "license": "BSL-1.1",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "data",
+    ".well-known",
+    "README.md",
+    "LICENSE"
+  ]
+}

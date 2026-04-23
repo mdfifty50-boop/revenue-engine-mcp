@@ -1,0 +1,35 @@
+{
+  "name": "B2B Cold Email - Problem-Solution",
+  "channel": "email",
+  "tone": "formal",
+  "steps": [
+    {
+      "step_number": 1,
+      "delay_days": 0,
+      "subject": "{{pain_point}} — a faster way for {{company_name}}",
+      "body": "Hi {{first_name}},\n\nI noticed {{company_name}} operates in the {{industry}} space. Many {{persona_title}}s I speak with mention {{pain_point_detail}} as a persistent challenge.\n\nWe built {{product_name}} specifically to solve this — {{value_prop}}.\n\n{{social_proof}}\n\nWould it make sense to show you a quick demo? Happy to find 15 minutes this week.\n\nBest,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{industry}}", "{{persona_title}}", "{{pain_point}}", "{{pain_point_detail}}", "{{product_name}}", "{{value_prop}}", "{{social_proof}}", "{{sender_name}}"]
+    },
+    {
+      "step_number": 2,
+      "delay_days": 3,
+      "subject": "Re: {{pain_point}} — a faster way for {{company_name}}",
+      "body": "Hi {{first_name}},\n\nJust floating this back up — I know {{persona_title}}s are typically buried in Q{{current_quarter}} priorities.\n\nQuick context: {{product_name}} helps companies like {{company_name}} {{key_benefit}}. Our typical customer sees {{metric}} within {{timeframe}}.\n\nWorth a conversation?\n\nBest,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{persona_title}}", "{{product_name}}", "{{key_benefit}}", "{{metric}}", "{{timeframe}}", "{{sender_name}}"]
+    },
+    {
+      "step_number": 3,
+      "delay_days": 5,
+      "subject": "Quick question, {{first_name}}",
+      "body": "Hi {{first_name}},\n\nI realize my previous emails may not have been relevant. If {{pain_point}} isn't a priority for {{company_name}} right now, I completely understand.\n\nBut if it is — here's a 2-minute case study showing how {{reference_company}} solved exactly this: {{case_study_url}}\n\nNo pressure either way.\n\nBest,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{pain_point}}", "{{reference_company}}", "{{case_study_url}}", "{{sender_name}}"]
+    },
+    {
+      "step_number": 4,
+      "delay_days": 7,
+      "subject": "Last note from me, {{first_name}}",
+      "body": "Hi {{first_name}},\n\nI don't want to be a bother — this will be my last email.\n\nIf {{pain_point}} becomes a priority for {{company_name}} in the future, I'd love to help. You can always reach me at {{sender_email}} or book time here: {{booking_url}}\n\nWishing you a great {{current_quarter}}.\n\nBest,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{pain_point}}", "{{sender_email}}", "{{booking_url}}", "{{sender_name}}"]
+    }
+  ]
+}

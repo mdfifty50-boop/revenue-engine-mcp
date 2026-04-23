@@ -1,0 +1,28 @@
+{
+  "name": "LinkedIn Connection + Message Sequence",
+  "channel": "linkedin",
+  "tone": "casual",
+  "steps": [
+    {
+      "step_number": 1,
+      "delay_days": 0,
+      "subject": null,
+      "body": "Hi {{first_name}}, I came across your profile while researching {{industry}} leaders in {{region}}. I'm working on {{product_name}} which helps {{persona_title}}s with {{pain_point}}. Would love to connect!",
+      "personalization_tokens": ["{{first_name}}", "{{industry}}", "{{region}}", "{{product_name}}", "{{persona_title}}", "{{pain_point}}"]
+    },
+    {
+      "step_number": 2,
+      "delay_days": 2,
+      "subject": null,
+      "body": "Thanks for connecting, {{first_name}}! I noticed {{company_name}} is in the {{industry}} space. We've been helping similar companies {{value_prop}}. Curious if this is something you've been thinking about?",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{industry}}", "{{value_prop}}"]
+    },
+    {
+      "step_number": 3,
+      "delay_days": 5,
+      "subject": null,
+      "body": "{{first_name}}, just wanted to share a quick win — {{reference_company}} used our approach to {{metric}}. Happy to share more details if it's relevant to what you're working on at {{company_name}}.",
+      "personalization_tokens": ["{{first_name}}", "{{reference_company}}", "{{metric}}", "{{company_name}}"]
+    }
+  ]
+}

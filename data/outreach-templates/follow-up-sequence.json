@@ -1,0 +1,21 @@
+{
+  "name": "Post-Demo Follow-Up Sequence",
+  "channel": "email",
+  "tone": "formal",
+  "steps": [
+    {
+      "step_number": 1,
+      "delay_days": 0,
+      "subject": "Great speaking with you, {{first_name}} — next steps",
+      "body": "Hi {{first_name}},\n\nThank you for taking the time to explore {{product_name}} today. As discussed, here's a summary of how we can help {{company_name}}:\n\n{{demo_summary}}\n\nNext steps:\n1. {{next_step_1}}\n2. {{next_step_2}}\n3. {{next_step_3}}\n\nLooking forward to moving this forward.\n\nBest,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{product_name}}", "{{company_name}}", "{{demo_summary}}", "{{next_step_1}}", "{{next_step_2}}", "{{next_step_3}}", "{{sender_name}}"]
+    },
+    {
+      "step_number": 2,
+      "delay_days": 3,
+      "subject": "Re: Next steps for {{company_name}}",
+      "body": "Hi {{first_name}},\n\nJust checking in on the next steps we discussed. I've prepared {{deliverable}} for your review — let me know if you'd like me to walk through it with your team.\n\nHappy to hop on a quick call whenever works.\n\nBest,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{deliverable}}", "{{sender_name}}"]
+    }
+  ]
+}

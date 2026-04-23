@@ -1,0 +1,81 @@
+{
+  "saudi": {
+    "regulations": [
+      { "name": "ZATCA Phase 2 (Integration Phase)", "deadline": "2025-01-01 onwards (waves)", "impact": "All Saudi businesses must integrate e-invoicing with ZATCA systems", "sector": "all" },
+      { "name": "Nitaqat (Saudization)", "deadline": "Ongoing", "impact": "Workforce nationalization quotas affecting hiring", "sector": "all" },
+      { "name": "PDPL (Personal Data Protection Law)", "deadline": "2024-09-14", "impact": "GDPR-equivalent data protection requirements", "sector": "technology" },
+      { "name": "Open Banking Framework (SAMA)", "deadline": "2025-Q2", "impact": "Banks must provide APIs for third-party access", "sector": "fintech" },
+      { "name": "Vision 2030 Entertainment", "deadline": "2030", "impact": "Massive entertainment sector development", "sector": "entertainment" }
+    ],
+    "payment_methods": ["mada", "SADAD", "Apple Pay", "STC Pay", "Tabby", "Tamara"],
+    "market_size_multiplier": 1.0,
+    "language": "ar",
+    "currency": "SAR"
+  },
+  "uae": {
+    "regulations": [
+      { "name": "UAE Corporate Tax (CT)", "deadline": "2024-06-01", "impact": "9% corporate tax on profits over AED 375,000", "sector": "all" },
+      { "name": "UAE Data Protection (DIFC/ADGM)", "deadline": "Ongoing", "impact": "Free zone specific data protection regulations", "sector": "technology" },
+      { "name": "UAE AML/CFT", "deadline": "Ongoing", "impact": "Anti-money laundering compliance for financial services", "sector": "fintech" },
+      { "name": "Golden Visa for Entrepreneurs", "deadline": "Ongoing", "impact": "10-year residency visa for qualifying entrepreneurs", "sector": "all" }
+    ],
+    "payment_methods": ["Apple Pay", "Samsung Pay", "Tabby", "Tamara", "PayBy"],
+    "market_size_multiplier": 0.8,
+    "language": "ar-en",
+    "currency": "AED"
+  },
+  "kuwait": {
+    "regulations": [
+      { "name": "CBK Fintech Sandbox", "deadline": "Ongoing", "impact": "Central Bank of Kuwait fintech testing environment", "sector": "fintech" },
+      { "name": "Kuwait Companies Law Update", "deadline": "2024", "impact": "Simplified business registration for SMEs", "sector": "all" }
+    ],
+    "payment_methods": ["KNET", "Apple Pay", "Samsung Pay", "Tabby"],
+    "market_size_multiplier": 0.3,
+    "language": "ar",
+    "currency": "KWD"
+  },
+  "bahrain": {
+    "regulations": [
+      { "name": "CBB Open Banking", "deadline": "2024", "impact": "First GCC country with open banking framework", "sector": "fintech" },
+      { "name": "Bahrain FinTech Bay", "deadline": "Ongoing", "impact": "Government-backed fintech accelerator", "sector": "fintech" }
+    ],
+    "payment_methods": ["BenefitPay", "Apple Pay", "Tabby"],
+    "market_size_multiplier": 0.15,
+    "language": "ar-en",
+    "currency": "BHD"
+  },
+  "qatar": {
+    "regulations": [
+      { "name": "QFC Data Protection", "deadline": "Ongoing", "impact": "Qatar Financial Centre data regulations", "sector": "fintech" },
+      { "name": "Qatar National Vision 2030", "deadline": "2030", "impact": "Economic diversification targets", "sector": "all" }
+    ],
+    "payment_methods": ["QPay", "Apple Pay", "Ooredoo Money"],
+    "market_size_multiplier": 0.25,
+    "language": "ar",
+    "currency": "QAR"
+  },
+  "oman": {
+    "regulations": [
+      { "name": "Oman Vision 2040", "deadline": "2040", "impact": "Economic diversification and digital transformation", "sector": "all" },
+      { "name": "In-Country Value (ICV)", "deadline": "Ongoing", "impact": "Local content requirements for government contracts", "sector": "all" }
+    ],
+    "payment_methods": ["thawani", "Apple Pay", "Omannet"],
+    "market_size_multiplier": 0.2,
+    "language": "ar",
+    "currency": "OMR"
+  },
+  "market_intelligence": {
+    "niches": {
+      "e-invoicing": { "tam_base_usd": 2400000000, "growth_rate": 0.24, "competitor_density": "medium" },
+      "hr-tech": { "tam_base_usd": 1800000000, "growth_rate": 0.18, "competitor_density": "high" },
+      "fintech": { "tam_base_usd": 5200000000, "growth_rate": 0.31, "competitor_density": "high" },
+      "edtech": { "tam_base_usd": 3100000000, "growth_rate": 0.22, "competitor_density": "medium" },
+      "healthtech": { "tam_base_usd": 4500000000, "growth_rate": 0.27, "competitor_density": "low" },
+      "logistics": { "tam_base_usd": 6800000000, "growth_rate": 0.19, "competitor_density": "medium" },
+      "proptech": { "tam_base_usd": 2100000000, "growth_rate": 0.15, "competitor_density": "low" },
+      "food-delivery": { "tam_base_usd": 7200000000, "growth_rate": 0.35, "competitor_density": "very_high" },
+      "insurance": { "tam_base_usd": 3800000000, "growth_rate": 0.14, "competitor_density": "medium" },
+      "compliance": { "tam_base_usd": 1500000000, "growth_rate": 0.28, "competitor_density": "low" }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "SaaS Starter",
+  "description": "Standard SaaS application with authentication, dashboard, and billing",
+  "framework": "Next.js 15",
+  "styling": "Tailwind CSS + shadcn/ui",
+  "pages": [
+    { "route": "/", "title": "Landing Page", "description": "Hero, features, pricing, CTA", "components": ["Hero", "FeatureGrid", "PricingTable", "Footer"] },
+    { "route": "/login", "title": "Login", "description": "Authentication page", "components": ["LoginForm", "SocialAuth"] },
+    { "route": "/signup", "title": "Sign Up", "description": "Registration page", "components": ["SignupForm", "SocialAuth"] },
+    { "route": "/dashboard", "title": "Dashboard", "description": "Main application dashboard", "components": ["StatsCards", "RecentActivity", "QuickActions"] },
+    { "route": "/settings", "title": "Settings", "description": "Account and billing settings", "components": ["ProfileForm", "BillingSection", "TeamManagement"] },
+    { "route": "/pricing", "title": "Pricing", "description": "Public pricing page", "components": ["PricingTable", "FAQ", "CTA"] }
+  ],
+  "features": [
+    { "name": "Authentication", "priority": "must-have", "complexity": "medium" },
+    { "name": "Dashboard", "priority": "must-have", "complexity": "medium" },
+    { "name": "Billing Integration", "priority": "must-have", "complexity": "high" },
+    { "name": "User Settings", "priority": "should-have", "complexity": "low" },
+    { "name": "Team Management", "priority": "nice-to-have", "complexity": "high" }
+  ]
+}

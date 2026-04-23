@@ -1,0 +1,29 @@
+{
+  "name": "GCC B2B Cold Email - Compliance-Focused",
+  "channel": "email",
+  "tone": "formal",
+  "language": "en",
+  "steps": [
+    {
+      "step_number": 1,
+      "delay_days": 0,
+      "subject": "{{regulation_name}} deadline approaching — is {{company_name}} ready?",
+      "body": "Dear {{first_name}},\n\nWith {{regulation_name}} {{compliance_status}}, many {{industry}} companies in {{region}} are racing to ensure compliance before {{deadline}}.\n\n{{product_name}} was purpose-built for this challenge. We help {{region}} businesses {{value_prop}} — fully compliant with {{regulation_name}} requirements.\n\n{{social_proof}}\n\nI would be happy to arrange a brief demonstration at your convenience. Would any time this week work for you?\n\nBest regards,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{regulation_name}}", "{{compliance_status}}", "{{industry}}", "{{region}}", "{{deadline}}", "{{product_name}}", "{{value_prop}}", "{{social_proof}}", "{{sender_name}}"]
+    },
+    {
+      "step_number": 2,
+      "delay_days": 4,
+      "subject": "Re: {{regulation_name}} compliance for {{company_name}}",
+      "body": "Dear {{first_name}},\n\nI wanted to follow up on my previous message regarding {{regulation_name}} compliance.\n\nI understand this is a busy period. To give you a quick sense of what's possible: {{reference_company}} in {{region}} used {{product_name}} to achieve full compliance in just {{timeframe}}, reducing their {{metric}}.\n\nWould a 15-minute call be helpful to explore whether this approach could work for {{company_name}}?\n\nBest regards,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{regulation_name}}", "{{reference_company}}", "{{region}}", "{{product_name}}", "{{timeframe}}", "{{metric}}", "{{sender_name}}"]
+    },
+    {
+      "step_number": 3,
+      "delay_days": 7,
+      "subject": "{{regulation_name}} — what we're seeing in the market",
+      "body": "Dear {{first_name}},\n\nI thought you might find this useful — we've compiled a brief analysis of how {{industry}} companies in {{region}} are approaching {{regulation_name}} compliance.\n\nKey finding: companies that automate compliance reporting save an average of {{hours_saved}} hours per month and avoid {{penalty_risk}}.\n\nI've attached a summary. Happy to discuss how this applies to {{company_name}} specifically.\n\nBest regards,\n{{sender_name}}",
+      "personalization_tokens": ["{{first_name}}", "{{company_name}}", "{{regulation_name}}", "{{industry}}", "{{region}}", "{{hours_saved}}", "{{penalty_risk}}", "{{sender_name}}"]
+    }
+  ]
+}

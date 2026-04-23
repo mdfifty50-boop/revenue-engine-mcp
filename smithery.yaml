@@ -1,0 +1,18 @@
+name: revenue-engine-mcp
+displayName: Revenue Engine MCP
+description: Autonomous revenue pipeline — from market research to deployed, monetized product. Chains research, app generation, deployment, outreach, lead discovery, and payment collection into a single MCP tool chain.
+license: BSL-1.1
+categories:
+  - productivity
+  - development
+  - business
+tools:
+  - scout_opportunity
+  - design_product
+  - generate_app
+  - deploy_app
+  - create_outreach
+  - find_leads
+  - activate_payments
+  - pipeline_status
+  - health_check

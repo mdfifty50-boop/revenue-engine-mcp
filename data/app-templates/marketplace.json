@@ -1,0 +1,20 @@
+{
+  "name": "Marketplace",
+  "description": "Two-sided marketplace with listings, search, and transactions",
+  "framework": "Next.js 15",
+  "styling": "Tailwind CSS + shadcn/ui",
+  "pages": [
+    { "route": "/", "title": "Home", "description": "Search bar, featured listings, categories", "components": ["SearchHero", "CategoryGrid", "FeaturedListings", "Footer"] },
+    { "route": "/search", "title": "Search Results", "description": "Filtered listing results", "components": ["FilterSidebar", "ListingGrid", "Pagination"] },
+    { "route": "/listing/[id]", "title": "Listing Detail", "description": "Full listing with contact", "components": ["ImageGallery", "ListingInfo", "SellerCard", "ContactForm"] },
+    { "route": "/dashboard", "title": "Seller Dashboard", "description": "Manage listings and orders", "components": ["StatsCards", "ListingManager", "OrderList"] },
+    { "route": "/create", "title": "Create Listing", "description": "Multi-step listing wizard", "components": ["ListingWizard", "ImageUpload", "PricingForm"] }
+  ],
+  "features": [
+    { "name": "Search with Filters", "priority": "must-have", "complexity": "medium" },
+    { "name": "Listing CRUD", "priority": "must-have", "complexity": "medium" },
+    { "name": "User Profiles", "priority": "must-have", "complexity": "medium" },
+    { "name": "Messaging", "priority": "should-have", "complexity": "high" },
+    { "name": "Reviews", "priority": "should-have", "complexity": "medium" }
+  ]
+}

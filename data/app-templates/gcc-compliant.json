@@ -1,0 +1,27 @@
+{
+  "name": "GCC-Compliant SaaS",
+  "description": "Arabic-first SaaS with RTL support, local payments, and regulatory compliance",
+  "framework": "Next.js 15",
+  "styling": "Tailwind CSS + shadcn/ui",
+  "pages": [
+    { "route": "/", "title": "Landing Page (Bilingual)", "description": "Arabic/English hero, features, social proof", "components": ["BilingualHero", "FeatureGrid", "ComplianceBadges", "Footer"] },
+    { "route": "/login", "title": "Login", "description": "Auth with local SSO options", "components": ["LoginForm", "NafathAuth", "SocialAuth"] },
+    { "route": "/dashboard", "title": "Dashboard", "description": "RTL-aware dashboard with local KPIs", "components": ["KPICards", "ComplianceStatus", "RecentActivity"] },
+    { "route": "/compliance", "title": "Compliance Center", "description": "Regulatory status and requirements", "components": ["ComplianceChecklist", "DeadlineTracker", "DocumentUpload"] },
+    { "route": "/reports", "title": "Reports", "description": "Regulatory report generation", "components": ["ReportGenerator", "ExportPDF", "AuditTrail"] },
+    { "route": "/settings", "title": "Settings", "description": "Account and localization settings", "components": ["ProfileForm", "LanguageToggle", "PaymentMethods"] }
+  ],
+  "features": [
+    { "name": "Arabic RTL Support", "priority": "must-have", "complexity": "medium" },
+    { "name": "Local Payment Integration", "priority": "must-have", "complexity": "high" },
+    { "name": "Compliance Dashboard", "priority": "must-have", "complexity": "high" },
+    { "name": "Bilingual Interface", "priority": "must-have", "complexity": "medium" },
+    { "name": "Document Generation", "priority": "should-have", "complexity": "medium" }
+  ],
+  "gcc_specific": {
+    "rtl_support": true,
+    "arabic_localization": true,
+    "local_payment_methods": ["mada", "KNET", "BenefitPay", "Tap"],
+    "compliance_modules": ["ZATCA", "UAE CT", "PDPL"]
+  }
+}
